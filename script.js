@@ -1,11 +1,11 @@
 const WEATHER_IMAGES = {
-  "day-sunny":    "images/sunday.png",
-  "day-cloudy":   "images/cloud.png",
-  "night-clear":  "images/sunnight.png",
-  "night-cloudy": "images/night-cloudy.png",
-  "rain":         "images/rainday.png",
-  "night-rain":   "images/rainnight.png",   // new
-  "snow":         "images/snow.png",
+  "day-sunny":    "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/sunday.png",
+  "day-cloudy":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/cloud.png",
+  "night-clear":  "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/sunnight.png",
+  "night-cloudy": "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/night-cloudy.png",
+  "rain":         "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/rainday.png",
+  "night-rain":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/rainnight.png",   // new
+  "snow":         "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/snow.png",
 };
 
 // Turn Open-Meteo's WMO weather code + is_day into one of the keys above
