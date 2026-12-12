@@ -29,7 +29,21 @@
           <li><a href="mailto:luciatthomas@gmail.com">Email</a></li>
           <li><a href="https://instagram.com/tacturi" target="_blank" rel="noopener">Instagram ↗</a></li>
         </ul>
-        <img id="weather-img" src="https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/sunday.png" alt="Current weather">
+        <div class="weather-widget">
+          <button id="weather-btn" class="weather-btn" aria-expanded="false"
+                  aria-controls="weather-popup" aria-label="Show current weather">
+            <img id="weather-img"
+                src="https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/sunday.png"
+                alt="Current weather">
+          </button>
+
+          <div id="weather-popup" class="weather-popup" hidden>
+            <p class="weather-city" id="weather-city">Checking the sky…</p>
+            <button id="weather-temp" class="weather-temp" title="Click to switch °F / °C"></button>
+            <p class="weather-desc" id="weather-desc"></p>
+            <p class="weather-quip" id="weather-quip"></p>
+          </div>
+        </div>      
       </nav>
     </aside>
 
