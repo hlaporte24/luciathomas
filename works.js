@@ -75,7 +75,7 @@ const works = [
 
     {
       src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionsfiguresprocess/actionsprocess1.jpg",
-      size: "half",
+      size: "full",
       label: "Process book",
       pages: ["https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionsprocess1.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess2.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess3.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess4.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess5.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess6.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess7.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess8.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess9.jpg"]
 
