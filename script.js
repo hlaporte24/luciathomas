@@ -1,12 +1,14 @@
+const IMG = "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/";
+
 const WEATHER_IMAGES = {
-  "day-sunny":    "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/apicharacters/sunday.png",
-  "night-clear":  "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/sunnight.png",
-  "rain":         "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/rainday.png",
-  "night-rain":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/rainnight.png", 
-  "snow-day":      "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/snowday.png",
-  "snow-night":     "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/snownight.png",
-  "day-cloudy":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/cloudday.png",
-  "night-cloudy": "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/cloudnight.png"
+  sunday:     IMG + "sunday.png",
+  sunnight:   IMG + "sunnight.png",
+  cloudday:   IMG + "cloudday.png",
+  cloudnight: IMG + "cloudnight.png",
+  rainday:    IMG + "rainday.png",
+  rainnight:  IMG + "rainnight.png",
+  snowday:    IMG + "snowday.png",
+  snownight:  IMG + "snownight.png"
 };
 
 // Turn Open-Meteo's WMO weather code + is_day into one of the keys above
@@ -14,12 +16,12 @@ function pickCondition(code, isDay) {
   const snow = [71, 73, 75, 77, 85, 86];
   const rain = [51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99];
 
-  if (snow.includes(code)) return isDay? "snowday": "snownight"
+  if (snow.includes(code)) return isDay ? "snowday" : "snownight";
   if (rain.includes(code)) return isDay ? "rainday" : "rainnight";
 
   const clear = code === 0 || code === 1;   // clear / mainly clear
   if (isDay) return clear ? "sunday" : "cloudday";
-  return clear ? "sunnight" : "cloudday";
+  return clear ? "sunnight" : "cloudnight";
 }
 
 async function updateWeatherImage(lat, lon) {
