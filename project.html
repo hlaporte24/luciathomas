@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://use.typekit.net/wet8ysw.css">
+  <title>Hannah La Porte - Website 3</title>
+          <link href="styles.css" rel="stylesheet">
+
+</head>
+  <body>
+  <div class="layout">
+
+    <aside class="sidebar">
+      <h1 class="name"><a href="index.html">Lucia Thomas</a></h1>
+
+      <nav aria-label="Main">
+        <div class="nav-group">
+          <ul class="nav-sub">
+            <li><a href="index.html">Illustration</a></li>
+            <li><a href="editorial.html">Editorial</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <ul class="nav-links">
+          <li><a href="mailto:hello@example.com">Email</a></li>
+          <li><a href="https://instagram.com" target="_blank" rel="noopener">Instagram ↗</a></li>
+        </ul>
+        <img id="weather-img" src="{{ site.asset_base }}/images/sunday.png" alt="Current weather">
+
+      </nav>
+    </aside>
+
+    <div class="page">
+    <main class="content">
+        <div class="work-page">
+            <a class="back" href="index.html">← Back to gallery</a>
+            <article id="work"></article>
+            <nav class="work-nav" id="work-nav"></nav>
+        </div>
+        </main>
+
+      <footer class="site-footer">
+        <div class="footer-content">
+          <p>&copy; 2026 Lucia Thomas. Designed by Hannah La Porte.</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+    <dialog id="lightbox" class="lightbox">
+    <button class="lb-close" aria-label="Close">×</button>
+    <button class="lb-prev" aria-label="Previous image">‹</button>
+    <img class="lb-img" src="" alt="">
+    <button class="lb-next" aria-label="Next image">›</button>
+    <p class="lb-count"></p>
+    </dialog>
+
+    <script src="script.js"></script>
+    <script src="works.js"></script>
+    <script src="project.js"></script>
+</body>
+</html>
