@@ -1,10 +1,11 @@
 const WEATHER_IMAGES = {
-  "day-sunny":   "images/sunday.png",
-  "day-cloudy":  "images/cloud.png",
-  "night-clear": "images/sunnight.png",
-  "night-cloudy":"images/night-cloudy.png",
-  "rain":        "images/rain.png",
-  "snow":        "images/snow.png",
+  "day-sunny":    "images/sunday.png",
+  "day-cloudy":   "images/cloud.png",
+  "night-clear":  "images/sunnight.png",
+  "night-cloudy": "images/night-cloudy.png",
+  "rain":         "images/rainday.png",
+  "night-rain":   "images/rainnight.png",   // new
+  "snow":         "images/snow.png",
 };
 
 // Turn Open-Meteo's WMO weather code + is_day into one of the keys above
@@ -13,7 +14,7 @@ function pickCondition(code, isDay) {
   const rain = [51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99];
 
   if (snow.includes(code)) return "snow";
-  if (rain.includes(code)) return "rain";
+  if (rain.includes(code)) return isDay ? "rain" : "night-rain";
 
   const clear = code === 0 || code === 1;   // clear / mainly clear
   if (isDay) return clear ? "day-sunny" : "day-cloudy";

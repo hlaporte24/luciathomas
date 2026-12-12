@@ -73,13 +73,23 @@ if (index === -1) {
 
   // ---- gallery ----
   // the regular images (everything that is not a book) flip through together
-  const normalSlides = items.filter(i => !i.pages);
-
+  const normalSlides = items.filter(i => !i.pages && !i.video);
   function makeGallery(list) {
     const g = document.createElement("div");
     g.className = "work-images";
 
     list.forEach(data => {
+        if (data.video) {
+        const vid = document.createElement("video");
+        vid.src = data.video;
+        vid.controls = true;
+        vid.playsInline = true;
+        vid.preload = "metadata";
+        if (data.poster) vid.poster = data.poster;
+        vid.className = "size-" + (data.size || "full");
+        g.append(vid);
+        return;                      // skip the image code below
+      }
       const img = document.createElement("img");
       img.src = data.src;                       // for a book, this is the cover
       img.alt = data.alt || work.title;

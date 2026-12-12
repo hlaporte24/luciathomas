@@ -83,6 +83,18 @@ const works = [
     images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLpacking.png", size: "full" }]
   },
 
+    {
+    id: "cooking",
+    section: "editorial",
+    besideText: 1,
+    title: "\"Easy Meals for Your First Apartment\"",
+    source: "WashU Student Life Housing Guide, Scene, 2026",
+    description: `This was an illustration and designed spread I completed for Student Life's 2026 Housing Guide`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/cookingspread.png", size: "full" }]
+  },
+
+
+
 
   {
     id: "tigerknight",
@@ -233,6 +245,18 @@ const works = [
     source: "Silly Squared Sticker Design Competition Winner, Spring 2025",
     description: `My sticker design won first place in the biannual Silly Squared Sticker design competition. I now serve as the co-creative director of Silly Squared! Read more about Silly Squared <a href="https://www.sillysquared.com/about" target="_blank" rel="noopener">here</a>`,
     images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/wolf.PNG", size: "full" }]
+  },
+
+  {
+    id: "poker",
+    section: "index",
+    besideText: 1,
+    title: "Game, Set, Match",
+    source: "Word and Image II, Sam Fox School of Design & Visual Arts, WashU, 2026",
+    description: `insert text here`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Storyboard.jpg", size: "full" },
+    { video: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/poker.mp4", poster: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/wolfthumb.png", size: "full"} ,
+    ]
   },
 
 
