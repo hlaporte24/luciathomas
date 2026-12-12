@@ -123,20 +123,20 @@ const works = [
     source: "Word and Image II, Sam Fox School of Design & Visual Arts, WashU, 2026",
     description: `Text here`,
     images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird1.jpg", size: "twothirds" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird2.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird3.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird4.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird5.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird6.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird7.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird8.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird9.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird10.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird11.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird12.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird13.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird14.jpg", size: "ninth" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird15.jpg", size: "ninth" },    
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird2.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird3.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird4.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird5.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird6.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird7.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird8.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird9.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird10.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird11.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird12.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird13.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird14.jpg", size: "quarter" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird15.jpg", size: "quarter" },    
     
 ]
   },
@@ -203,6 +203,36 @@ const works = [
     
 
 ]
+  },
+
+{
+    id: "tellmehow",
+    section: "index",
+    besideText: 1,
+    title: "Tell Me How",
+    source: "Word and Image II, Sam Fox School of Design & Visual Arts, WashU, 2026",
+    description: `Text here`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/Thumbnailtellmehow.png", size: "twothirds" },
+    {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/DraftTellMeHowBook22.png", size: "third" },
+    {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/DraftTellMeHowBook23.png", size: "third" },
+    {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/DraftTellMeHowBook24.png", size: "third" },
+
+    {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/DraftTellMeHowBook25.png", size: "third" },
+    {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/DraftTellMeHowBook26.png", size: "third" },
+    {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/Tellmehow/DraftTellMeHowBook27.png", size: "third" },
+    
+
+]
+  },
+
+  {
+    id: "wolf",
+    section: "index",
+    besideText: 1,
+    title: "Wolf",
+    source: "Silly Squared Sticker Design Competition Winner, Spring 2025",
+    description: `My sticker design won first place in the biannual Silly Squared Sticker design competition. I now serve as the co-creative director of Silly Squared! Read more about Silly Squared <a href="https://www.sillysquared.com/about" target="_blank" rel="noopener">here</a>`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/wolf.PNG", size: "full" }]
   },
 
 
