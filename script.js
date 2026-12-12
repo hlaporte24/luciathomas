@@ -1,11 +1,12 @@
 const WEATHER_IMAGES = {
-  "day-sunny":    "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/sunday.png",
-  "day-cloudy":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/cloud.png",
-  "night-clear":  "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/sunnight.png",
-  "night-cloudy": "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/night-cloudy.png",
-  "rain":         "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/rainday.png",
-  "night-rain":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/rainnight.png",   // new
-  "snow":         "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/snow.png",
+  "day-sunny":    "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/apicharacters/sunday.png",
+  "night-clear":  "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/sunnight.png",
+  "rain":         "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/rainday.png",
+  "night-rain":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/rainnight.png", 
+  "snow-day":      "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/snowday.png",
+  "snow-night":     "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/snownight.png",
+  "day-cloudy":   "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/cloudday.png",
+  "night-cloudy": "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/apicharacters/cloudnight.png"
 };
 
 // Turn Open-Meteo's WMO weather code + is_day into one of the keys above
@@ -13,12 +14,12 @@ function pickCondition(code, isDay) {
   const snow = [71, 73, 75, 77, 85, 86];
   const rain = [51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99];
 
-  if (snow.includes(code)) return "snow";
-  if (rain.includes(code)) return isDay ? "rain" : "night-rain";
+  if (snow.includes(code)) return isDay? "snowday": "snownight"
+  if (rain.includes(code)) return isDay ? "rainday" : "rainnight";
 
   const clear = code === 0 || code === 1;   // clear / mainly clear
-  if (isDay) return clear ? "day-sunny" : "day-cloudy";
-  return clear ? "night-clear" : "night-cloudy";
+  if (isDay) return clear ? "sunday" : "cloudday";
+  return clear ? "sunnight" : "cloudday";
 }
 
 async function updateWeatherImage(lat, lon) {
