@@ -1,8 +1,8 @@
-/*const WEATHER_IMAGES = {
+const WEATHER_IMAGES = {
   "day-sunny":   "images/sunday.png",
   "day-cloudy":  "images/cloud.png",
   "night-clear": "images/sunnight.png",
-  /*"night-cloudy":"images/night-cloudy.png",
+  "night-cloudy":"images/night-cloudy.png",
   "rain":        "images/rain.png",
   "snow":        "images/snow.png",
 };
@@ -56,4 +56,4 @@ function testWeather(code, isDay) {
   const condition = pickCondition(code, isDay);
   document.getElementById("weather-img").src = WEATHER_IMAGES[condition];
   console.log(condition);
-}*/
+}

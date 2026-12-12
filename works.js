@@ -39,18 +39,50 @@ const works = [
     title: "\"Department of Homeland Security final rule raises concerns for WashU international students\"",
     source: "WashU Student Life News, 2026",
     description: `You can
-    <a href="https://www.studlife.com/news/2026/10/14/department-of-homeland-security-final-rule-raises-concerns-for-washu-international-students" target="_blank" rel="noopener">read it here</a>`,images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLdhs.png", size: "twothirds" }]
+    <a href="https://www.studlife.com/news/2026/10/14/department-of-homeland-security-final-rule-raises-concerns-for-washu-international-students" target="_blank" rel="noopener">read it here</a>`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLdhs.png", size: "full" }]
   },
 
   {
     id: "campuslife",
     section: "editorial",
     besideText: 1,
-    title: "\"Department of Homeland Security final rule raises concerns for WashU international students\"",
+    title: "Unpublished",
     source: "WashU Student Life News, 2026",
-    description: `text`,
-    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLcampuslife.JPG", size: "twothirds" }]
+    description: `This is from an unpublished Student Life article.`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLcampuslife.JPG", size: "full" }]
   },
+
+  {
+    id: "bestofmap",
+    section: "editorial",
+    besideText: 1,
+    title: "Unpublished",
+    source: "WashU Student Life Best Of, 2026",
+    description: `This is from an unpublished Student Life article.`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLbestof2.png", size: "full" }]
+  },
+
+  {
+    id: "bestofcooking",
+    section: "editorial",
+    besideText: 1,
+    title: "Unpublished",
+    source: "WashU Student Life Best Of, 2026",
+    description: `This is from an unpublished Student Life article.`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLbestof.png", size: "full" }]
+  },
+
+  {
+    id: "packing",
+    section: "editorial",
+    besideText: 1,
+    title: "\"Everything I wish I knew as a First-Year\"",
+    source: "WashU Student Life, Scene, 2025",
+    description: `You can <a href="https://www.studlife.com/scene/2025/08/27/everything-i-wish-i-knew-as-a-first-year" target="_blank" rel="noopener">read it here</a>`,
+    images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/editorial/SLpacking.png", size: "full" }]
+  },
+
 
   {
     id: "tigerknight",
@@ -74,8 +106,8 @@ const works = [
     { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfigures/interview.jpg", size: "half" },
 
     {
-      src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionsfiguresprocess/actionsprocess1.jpg",
-      size: "full",
+      src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionsprocess1.jpg",
+      size: "third",
       label: "Process book",
       pages: ["https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionsprocess1.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess2.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess3.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess4.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess5.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess6.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess7.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess8.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/actionfiguresprocess/actionprocess9.jpg"]
 
@@ -91,20 +123,21 @@ const works = [
     source: "Word and Image II, Sam Fox School of Design & Visual Arts, WashU, 2026",
     description: `Text here`,
     images: [{ src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird1.jpg", size: "twothirds" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird2.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird3.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird4.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird5.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird6.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird7.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird8.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird9.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird10.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird11.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird12.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird13.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird14.jpg", size: "half" },
-    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird15.jpg", size: "half" },    
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird2.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird3.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird4.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird5.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird6.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird7.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird8.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird9.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird10.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird11.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird12.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird13.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird14.jpg", size: "ninth" },
+    { src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/birdcards/bird15.jpg", size: "ninth" },    
+    
 ]
   },
 
@@ -146,6 +179,14 @@ const works = [
     {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacks/jacks6.jpg", size: "half" },
     
     {src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacks/jacks7.jpg", size: "half" }, 
+
+    {
+      src: "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess1.jpg",
+      size: "half",
+      label: "Process book",
+      pages: ["https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess1.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess2.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess3.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess4.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess5.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess6.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess7.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess8.jpg", "https://pub-83371b9fc7a2471baad780efd2d1d36e.r2.dev/images/jacksprocess/jacksprocess9.jpg"]
+
+    }
 ]
   },
 
