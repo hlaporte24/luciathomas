@@ -1,5 +1,4 @@
 // ---------- weather character ----------
-// Uses two free APIs, no keys needed:
 //   Open-Meteo (weather)        https://open-meteo.com
 //   BigDataCloud (city name)    https://www.bigdatacloud.com/free-api/free-reverse-geocode-to-city-api
 
